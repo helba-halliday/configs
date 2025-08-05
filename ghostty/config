@@ -1,0 +1,18 @@
+theme = UltraDark
+window-theme = ghostty
+window-save-state = always
+
+cursor-style = block
+cursor-style-blink = false
+
+#background-opacity = 0.80
+unfocused-split-opacity = 0.6
+background-blur-radius = 20
+
+# Font configuration
+font-family = Inconsolata
+font-size = 16.0
+
+# Color
+background = 191008
+foreground = FFBF00
